@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',function(){const form=document.getElementById('contactForm');if(form){form.addEventListener('submit',function(e){e.preventDefault();document.getElementById('formNotice').textContent='Gracias por tu mensaje. Este formulario es una demostración del proyecto.';form.reset();});}});
